@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grabby — Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #1a1a1a;
+        }
+
+        .last-updated {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 30px;
+            font-style: italic;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 28px;
+            margin-bottom: 12px;
+            color: #1a1a1a;
+        }
+
+        p {
+            margin-bottom: 14px;
+            text-align: justify;
+        }
+
+        ul {
+            margin: 14px 0 14px 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        strong {
+            color: #1a1a1a;
+        }
+
+        .contact-info {
+            background-color: #f5f5f5;
+            padding: 16px;
+            border-radius: 6px;
+            margin-top: 28px;
+        }
+
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+
+        a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Grabby — Privacy Policy</h1>
+        <p class="last-updated">Last updated: April 2026</p>
+
+        <h2>1. Data Collection</h2>
+        <p>
+            Grabby does <strong>NOT</strong> collect, transmit, or store any personal data on external servers.
+            All processing happens entirely on your device. We respect your privacy and do not engage in any form
+            of remote data collection or telemetry.
+        </p>
+
+        <h2>2. What Data Is Stored Locally</h2>
+        <p>
+            Grabby stores the following data locally on your device using <code>chrome.storage.local</code>:
+        </p>
+        <ul>
+            <li><strong>User Settings:</strong> Your preferences and toggle configurations for the extension.</li>
+            <li><strong>Daily Visit Counters:</strong> Dates and visit counts only — no URLs, no site names, no identifying information.</li>
+            <li><strong>Streak Statistics:</strong> Information about your digital wellness streaks and milestones.</li>
+        </ul>
+        <p>
+            All data remains on your device and is synchronized only with your Chrome profile across your personal devices
+            (if you are signed into Chrome). No data is sent to any external service.
+        </p>
+
+        <h2>3. Network Requests</h2>
+        <p>
+            Grabby makes <strong>zero outbound network requests</strong>. The extension only reads tab URLs locally
+            to determine if they match your configured patterns. All URL matching and decision-making happens on your device.
+        </p>
+
+        <h2>4. Permissions</h2>
+        <p>
+            Grabby requests the following permissions to function properly:
+        </p>
+        <ul>
+            <li><strong>tabs:</strong> Check URLs of open tabs to match against your configured patterns.</li>
+            <li><strong>history:</strong> Delete specific entries from your browser history at your request.</li>
+            <li><strong>storage:</strong> Save your settings and statistics locally in chrome.storage.local.</li>
+            <li><strong>alarms:</strong> Run scheduled timers for streak tracking and notifications.</li>
+            <li><strong>notifications:</strong> Show alerts and reminders for digital wellness breaks.</li>
+            <li><strong>scripting:</strong> Inject overlay messages on matched pages (e.g., break reminders).</li>
+            <li><strong>activeTab:</strong> Access the current tab to apply overlay functionality.</li>
+        </ul>
+
+        <h2>5. No Third-Party Services</h2>
+        <p>
+            Grabby does not integrate with any third-party services, analytics platforms, or tracking systems.
+            We use no analytics, tracking pixels, external APIs, or advertisement networks. Your data is yours alone.
+        </p>
+
+        <h2>6. Contact</h2>
+        <div class="contact-info">
+            <p>
+                If you have any questions or concerns about this privacy policy, please contact us:
+            </p>
+            <p>
+                <strong>Telegram:</strong> <a href="https://t.me/max_dev_portfolio_bot">@max_dev_portfolio_bot</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
